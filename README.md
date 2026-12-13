@@ -75,7 +75,7 @@ Some knowledge about how the Pokey chip operates is recommended, but not strictl
 
 ![MIDI Channels](images/midi-channels.png)
 
-Each plugin instance can be configured to listen and respond to four blocks of MIDI channels (1-4, 5-8, 9-12, or 13-16).
+Each plugin instance can be configured to listen and respond to one of four blocks of MIDI channels (1-4, 5-8, 9-12, or 13-16).
 This distinction is necessary if you want to eventually playback the result on real hardware.
 The selected block of MIDI channels maps directly to the four Pokey channels.
 So if you select 9-12, MIDI channel 9 will be played back on Pokey channel 1, MIDI channel 10 on Pokey channel 2, and so forth.
@@ -140,7 +140,7 @@ The frequency resolution is again limited to 8-bits, and underneath the button i
 That's two pairs creating two ```2CH Linked``` instruments, and then one is filtered by the other, resulting in a single instrument with the same timbre as ```2CH Filter``` instruments, but with 16-bit frequency resolution.
 
 When playing multiple instruments on multiple channels at once on a single plugin instance, there's a possibility of channel conflicts.
-See **Channel Priorities** below how these are resolved.
+See [**Channel Priorities**](#channel-priorities) below how these are resolved.
 In short, the instrument with the highest priority wins, and the lowest priority is muted.
 
 ##### Pokey Channel Clocks
